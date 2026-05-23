@@ -1,0 +1,11 @@
+Hit,Accession,E-value,% Identity,Organism
+1,NP_872313,0.0,100.0,Homo sapiens
+2,CAG30732,0.0,99.8,Homo sapiens
+3,XP_003831116,0.0,99.8,Pan paniscus
+4,XP_002823299,0.0,99.1,Pongo abelii
+5,XP_016778846,0.0,99.3,Pan troglodytes
+6,PNJ25506,0.0,98.9,Pongo abelii
+7,XP_003252159,0.0,98.9,Nomascus leucogenys
+8,XP_054300129,0.0,98.7,Pongo pygmaeus
+9,XP_032029575,0.0,98.5,Hylobates moloch
+10,XP_004053212,0.0,98.5,Gorilla gorilla gorilla
