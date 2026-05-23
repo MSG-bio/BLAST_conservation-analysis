@@ -5,7 +5,7 @@ import csv
 # 1st: Read the FASTA file
 record = SeqIO.read( "CADM3_AS1.fasta" , "fasta")
 print(f"Sequence loaded: {record.id}")
-print(f"Lenght: {len(record.seq)} amino acids")
+print(f"Length: {len(record.seq)} nucleotides")
 
 if os.path.exists("CADM3_AS1_results.xml"):
     print("XML already exists, skipping BLAST...")
@@ -15,7 +15,7 @@ else:
     print("\nRunning BLAST ... this will take 1-2  minutes, be patient.")
     result_handle = NCBIWWW.qblast("blastn", "nt" , record.seq)
 
-# 3rd: Save raw XML
+    # 3rd: Save raw XML
     with open("CADM3_AS1_results.xml", "w") as f:
         f.write(result_handle.read())
     print("Results saved to CADM3_AS1_results.xml")
@@ -25,7 +25,7 @@ with open("CADM3_AS1_results.xml") as f:
     blast_record = NCBIXML.read(f)
 
 print(f"\nTop 10 hits from {record.id}: \n")
-print(f"{'Hit' : <5} {'Acession' : <15} {'E-value' : <12} {'% Identity': <12} {'organism'}")
+print(f"{'Hit' : <5} {'Accession' : <15} {'E-value' : <12} {'% Identity': <12} {'organism'}")
 print("-" *80)
 
 with open("CADM3_AS1_results.csv", "w", newline="") as f:
